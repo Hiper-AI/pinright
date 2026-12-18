@@ -68,9 +68,9 @@
     "ci:local": "node scripts/ci-local.mjs"
   },
   "dependencies": {
-    "@modelcontextprotocol/server": "2.4.0",
+    "@modelcontextprotocol/server": "2.5.0",
     "jsonc-parser": "3.3.1",
-    "semver": "7.8.5",
+    "semver": "7.8.6",
     "zod": "4.6.7"
   },
   "devDependencies": {
